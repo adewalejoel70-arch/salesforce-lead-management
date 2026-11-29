@@ -18,6 +18,10 @@ A sales team needs a consistent way to qualify enquiries, assign follow-up and k
 - **Reporting:** Built reports for opportunities by stage, leads by qualification status and open activities by assignee. A four-widget dashboard presents pipeline value by stage, opportunity count, qualification status and open activities.
 - **Access configuration:** Created a Lead permission set and assigned it to a separate minimum-access test user. Diagnosed a blank lead page and assigned a Lead page layout to the test user's profile.
 
+## Video walkthrough
+
+[Watch the Salesforce lead qualification demonstration](https://drive.google.com/file/d/1bRdRmslYc3MPrWa0ghqPz0Xg1gHZtB-y/view)
+
 ## Workflow
 
 ```mermaid
@@ -39,7 +43,7 @@ flowchart LR
 - The flow was configured for updates to existing leads. Leads created already qualified, queue-owned leads and repeat qualification require further design and testing.
 - The permission test verified one user's access to a particular lead and one successful field edit. It was not a comprehensive assessment of sharing or security.
 - The project runs in a Salesforce Developer Edition org. This repository is a written project showcase; it does not contain exported Salesforce metadata or a live Salesforce integration.
-- A guided demonstration of the org can be provided on request. Screenshots and a walkthrough can be added after review and appropriate redaction.
+- A guided demonstration of the org can be provided on request. Screenshots can be added after review and appropriate redaction.
 
 ## Skills demonstrated
 
